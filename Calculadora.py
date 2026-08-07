@@ -1,4 +1,5 @@
 #criar uma caulculadora simples em python
+from py_compile import main
 import tkinter as tk
 #funções
 def clicar(valor):
@@ -92,3 +93,5 @@ for i in range(4):
 
 #executar a janela
     janela.mainloop()
+
+#executavel
